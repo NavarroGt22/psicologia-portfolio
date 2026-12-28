@@ -8,6 +8,13 @@ Desenvolvi um MVP para acompanhar o trabalho de um psicólogo desde a reserva de
 
 ![Agenda semanal com horários fictícios, indicação de disponibilidade e alternância entre dia, semana e mês](imagens/agenda-semanal.png)
 
+## Destaques técnicos
+
+- Consistência de agendamentos recorrentes com transações e restrições de exclusão no PostgreSQL.
+- Preservação do histórico de evoluções por versionamento.
+- Autorização, auditoria e isolamento por organização.
+- Validação local de cenários de concorrência e navegação responsiva.
+
 ## Da agenda à evolução
 
 1. **Agendamento.** O profissional escolhe um perfil fictício e confere a disponibilidade. Em uma série semanal, pode excluir ou remarcar datas antes de confirmar.
@@ -50,3 +57,10 @@ Na confirmação, a API revalida os horários dentro de uma transação. O Postg
 O próximo passo é validar a usabilidade com profissionais convidados em ambiente separado. O piloto com dados reais depende de revisão jurídica, avaliação de segurança e testes de recuperação.
 
 [Perfil de desenvolvimento no GitHub](https://github.com/NavarroGt22)
+
+## Outros projetos e contato
+
+- [Perfil GitHub](https://github.com/NavarroGt22)
+- [MeuCorteJá](https://github.com/NavarroGt22/Meucorteja-portfolio)
+- [CEBE-Portal — projeto acadêmico em equipe, contribuição no chat em tempo real](https://github.com/gustavojgalvao/CEBE-Portal)
+- [LinkedIn](https://www.linkedin.com/in/rafael-oliveira-navarro-de-andrade-822b23367)
