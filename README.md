@@ -8,6 +8,14 @@ Desenvolvi um MVP para acompanhar o trabalho de um psicólogo desde a reserva de
 
 ![Agenda semanal com horários fictícios, indicação de disponibilidade e alternância entre dia, semana e mês](imagens/agenda-semanal.png)
 
+[Atualizações, testes e próximos passos](ATUALIZACOES.md)
+
+## O que mudou na última entrega
+
+O painel reúne os atendimentos do dia, os registros pendentes e os valores a receber. Pela ficha do paciente, o profissional pode retomar um rascunho, revisar uma correção e baixar as evoluções publicadas em PDF após confirmar sua identidade.
+
+No financeiro, implementei uma prévia para distribuir pagamentos parciais entre as consultas mais antigas do mesmo paciente. O fechamento mensal identifica alterações posteriores e preserva o resumo anterior para conferência.
+
 ## Destaques técnicos
 
 - Consistência de agendamentos recorrentes com transações e restrições de exclusão no PostgreSQL.
@@ -34,7 +42,7 @@ Na confirmação, a API revalida os horários dentro de uma transação. O Postg
 | Interface | React, Next.js e Tailwind CSS. Agenda diária, semanal e mensal com navegação responsiva. |
 | API | NestJS e TypeScript. Validação de entrada, autorização e auditoria das operações. |
 | Persistência | Prisma e PostgreSQL. Transações, restrições de integridade e Row-Level Security para isolar organizações. |
-| Acesso | OIDC local e segundo fator com chave de acesso via WebAuthn. |
+| Acesso | OIDC local com chave de acesso WebAuthn e Windows Hello. |
 | Privacidade | Campos sensíveis com AES-256-GCM. A busca é confirmada pelo usuário e executada em memória no servidor. |
 | Ambiente | PostgreSQL temporário com opção de execução via Docker. O gerenciamento de chaves é simulado na demo. |
 
@@ -54,7 +62,7 @@ Na confirmação, a API revalida os horários dentro de uma transação. O Postg
 | Falha na auditoria durante uma exportação | A entrega do arquivo foi bloqueada. |
 | Navegação com Playwright em 360 e 1280 px | A linha do tempo exibiu as versões e a agenda reabriu a sessão sem duplicá-la. |
 
-O próximo passo é validar a usabilidade com profissionais convidados em ambiente separado. O piloto com dados reais depende de revisão jurídica, avaliação de segurança e testes de recuperação.
+Os 40 testes unitários do Vitest passaram na última execução local. Os próximos passos incluem validar a acessibilidade em dispositivos físicos e preparar uma demonstração separada para profissionais convidados. O piloto com dados reais depende de revisão jurídica, avaliação de segurança e testes de recuperação.
 
 [Perfil de desenvolvimento no GitHub](https://github.com/NavarroGt22)
 
